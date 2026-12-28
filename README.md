@@ -1,14 +1,22 @@
-# Project 2.2: Small-Object Detection (YOLOv8 vs. RT-DETR), Sliced Inference (SAHI) & INT8 ONNX Quantization
+# Project 2.2: Small-Object Detection
+### YOLOv8 vs. RT-DETR | SAHI Sliced Inference | INT8 ONNX Quantization
 
 ## Overview
 
 This project focuses on improving small-object detection in industrial safety environments, specifically detecting workers wearing or not wearing safety helmets in construction-site CCTV footage.
 
-The project explores YOLOv8 and RT-DETR object detection architectures, SAHI sliced inference for small-object detection, and INT8 ONNX quantization for efficient edge deployment.
+The project explores YOLOv8 and RT-DETR object detection architectures, SAHI (Slicing Aided Hyper Inference) for detecting small objects, and INT8 ONNX quantization for efficient edge deployment.
+
+The objective is to improve detection performance for distant workers while reducing model size and inference latency.
+
+## Project Links
+
+- **Google Colab Notebook:** [Open Project 2.2 in Google Colab](https://colab.research.google.com/drive/1vmUw5RAE7gxfFAypGLBZ-HjYMRPLHn-L?usp=sharing)
+- **GitHub Repository:** [Project 2.2 Repository](https://github.com/naghulpranav001/Project_2.2_Small_Object_Detection_YOLOv8_RT_DETR_SAHI_INT8_ONNX_Quantization)
 
 ## Objectives
 
-- Understand and analyze the Safety Helmet Wearing Dataset.
+- Analyze the Safety Helmet Wearing Dataset.
 - Convert Pascal VOC XML annotations into YOLO format.
 - Train and evaluate YOLOv8 object detection models.
 - Investigate small-object detection performance.
@@ -20,11 +28,13 @@ The project explores YOLOv8 and RT-DETR object detection architectures, SAHI sli
 
 ## Dataset
 
-Safety Helmet Wearing Dataset
+**Safety Helmet Wearing Dataset**
 
-- Total images: 5,000
-- Total XML annotations: 5,000
-- Total object annotations: 75,578
+| Dataset Property | Value |
+|---|---:|
+| Total Images | 5,000 |
+| Total XML Annotations | 5,000 |
+| Total Object Annotations | 75,578 |
 
 ### Dataset Split
 
@@ -33,8 +43,9 @@ Safety Helmet Wearing Dataset
 | Training | 3,500 |
 | Validation | 1,000 |
 | Testing | 500 |
+| **Total** | **5,000** |
 
-The dataset is not included in this repository. Please obtain the dataset separately.
+The dataset is not included in this repository. Please obtain the dataset separately and configure the dataset paths before running the notebooks.
 
 ## Technologies Used
 
@@ -47,38 +58,47 @@ The dataset is not included in this repository. Please obtain the dataset separa
 - ONNX Runtime
 - Jupyter Notebook
 - Google Colab
-- Matplotlib
 - OpenCV
+- Matplotlib
 
 ## Project Implementation
 
-### Day 1: Dataset Initialization and Understanding
-- Dataset inspection
-- XML annotation analysis
+### Day 1 — Dataset Initialization and Understanding
+
+- Dataset inspection and analysis
+- Pascal VOC XML annotation analysis
 - XML to YOLO annotation conversion
 - Dataset splitting and configuration
+- Bounding-box and class-distribution analysis
 
-### Day 2: YOLOv8 Baseline Training
+### Day 2 — YOLOv8 Baseline Training
+
 - Pretrained YOLOv8 model setup
 - Baseline model training
-- Evaluation and visualization
+- Validation and test evaluation
+- Training curves and confusion-matrix visualization
+- Prediction visualization
 
-### Day 3: SAHI Small-Object Detection
-- Small-object analysis
-- Sliced inference implementation
-- SAHI configuration tuning
-- YOLO vs. SAHI evaluation
+### Day 3 — SAHI Small-Object Detection
 
-### Day 4: ONNX Export and INT8 Quantization
+- Small-object size analysis
+- SAHI sliced inference implementation
+- Slice configuration tuning
+- Baseline YOLO vs. SAHI comparison
+- Full test-set evaluation
+
+### Day 4 — ONNX Export and INT8 Quantization
+
 - ONNX model export
-- INT8 quantization
-- Inference latency benchmarking
-- Model size comparison
-- RT-DETR baseline exploration
+- INT8 quantization and calibration
+- ONNX inference benchmarking
+- Model size and latency comparison
+- RT-DETR baseline exploration and comparison
+- Final evaluation and result analysis
 
 ## ONNX Benchmark Results
 
-CPU benchmark using 100 images:
+CPU benchmark performed using 100 images.
 
 | Model | Average Latency | FPS | Model Size |
 |---|---:|---:|---:|
@@ -86,33 +106,58 @@ CPU benchmark using 100 images:
 | INT8 ONNX | 40.80 ms | 24.51 | 3.48 MB |
 | Calibrated INT8 ONNX | 40.76 ms | 24.53 | 3.48 MB |
 
-INT8 quantization reduced model size and improved inference speed in the measured CPU benchmark.
+### Benchmark Observations
+
+- INT8 quantization reduced the ONNX model size from 12.16 MB to 3.48 MB.
+- Calibrated INT8 achieved an average latency of 40.76 ms.
+- The calibrated INT8 model achieved 24.53 FPS in the measured CPU benchmark.
+- Quantization improved inference speed and reduced model size in the tested environment.
 
 ## Repository Structure
 
 ```text
 Project-2.2/
-+-- notebooks/
-�   +-- 01_dataset_understanding_and_eda.ipynb
-�   +-- 02_yolov8_baseline_training.ipynb
-�   +-- 03_sahi_small_object_detection.ipynb
-�   +-- 04_onnx_quantization_benchmark.ipynb
-+-- .gitignore
-+-- README.md
+├── notebooks/
+│   ├── 01_dataset_understanding_and_eda.ipynb
+│   ├── 02_yolov8_baseline_training.ipynb
+│   ├── 03_sahi_small_object_detection.ipynb
+│   └── 04_onnx_quantization_benchmark.ipynb
+├── results/
+│   ├── day1/
+│   ├── day2/
+│   ├── day3/
+│   └── day4/
+├── .gitignore
+└── README.md
 ```
+
+The `results/` directory contains experiment outputs, evaluation metrics, plots, and visualizations.
 
 ## How to Run
 
-1. Clone this repository.
-2. Install the required dependencies.
-3. Obtain the dataset separately.
-4. Configure the dataset paths.
-5. Open the notebooks using Jupyter Notebook or Google Colab.
-6. Execute the notebooks in the appropriate order.
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/naghulpranav001/Project_2.2_Small_Object_Detection_YOLOv8_RT_DETR_SAHI_INT8_ONNX_Quantization.git
+   ```
+
+2. Navigate to the project directory.
+
+3. Install the required dependencies.
+
+4. Obtain the Safety Helmet Wearing Dataset separately.
+
+5. Configure the dataset paths.
+
+6. Open the notebooks using Jupyter Notebook or Google Colab.
+
+7. Execute the notebooks in the appropriate order.
+
+**Google Colab:** [Open the Project Notebook](https://colab.research.google.com/drive/1vmUw5RAE7gxfFAypGLBZ-HjYMRPLHn-L?usp=sharing)
 
 ## Author
 
-Naghul Pranav
+**Naghul Pranav**
 
 Computer Science Engineering
 
