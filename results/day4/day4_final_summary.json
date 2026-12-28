@@ -1,0 +1,75 @@
+{
+    "project": "Project 2.2 - Small-Object Detection",
+    "day": 4,
+    "completed_tasks": [
+        "FP32 ONNX export",
+        "INT8 ONNX quantization",
+        "INT8 output quantization diagnostic and output fix",
+        "Representative calibration experiment",
+        "FP32 vs INT8 test accuracy evaluation",
+        "Fair ONNX CPU speed benchmark",
+        "Pretrained RT-DETR-L vs YOLOv8-Nano CPU speed benchmark"
+    ],
+    "fp32_int8_accuracy_comparison": [
+        {
+            "Model": "FP32 ONNX",
+            "Precision": 0.877,
+            "Recall": 0.6645,
+            "mAP50": 0.7257,
+            "mAP50-95": 0.4576,
+            "Latency_ms": 55.963,
+            "Size_MB": 12.161
+        },
+        {
+            "Model": "Original INT8 Output-Fixed",
+            "Precision": 0.8031,
+            "Recall": 0.5757,
+            "mAP50": 0.6417,
+            "mAP50-95": 0.3442,
+            "Latency_ms": 40.799,
+            "Size_MB": 3.485
+        },
+        {
+            "Model": "Calibrated INT8 Output-Fixed",
+            "Precision": 0.7769,
+            "Recall": 0.5939,
+            "mAP50": 0.6387,
+            "mAP50-95": 0.3441,
+            "Latency_ms": 40.757,
+            "Size_MB": 3.485
+        }
+    ],
+    "fp32_vs_calibrated_int8_difference": {
+        "Precision_Difference_percentage_points": -10.01,
+        "Recall_Difference_percentage_points": -7.06,
+        "mAP50_Difference_percentage_points": -8.7,
+        "mAP50_95_Difference_percentage_points": -11.35,
+        "Latency_Speedup": 1.373,
+        "Model_Size_Reduction_percentage": 71.34
+    },
+    "rtdetr_vs_yolov8_speed_comparison": [
+        {
+            "Model": "YOLOv8-Nano",
+            "Average_Latency_ms": 86.824,
+            "Median_Latency_ms": 86.376,
+            "FPS": 11.518,
+            "Model_Size_MB": 6.174,
+            "Benchmark_Type": "CPU inference speed only"
+        },
+        {
+            "Model": "RT-DETR-L",
+            "Average_Latency_ms": 770.525,
+            "Median_Latency_ms": 764.304,
+            "FPS": 1.298,
+            "Model_Size_MB": 63.43,
+            "Benchmark_Type": "CPU inference speed only"
+        }
+    ],
+    "conclusion": {
+        "compression": "INT8 models are approximately 71.35% smaller than FP32.",
+        "speed": "INT8 models achieved approximately 1.37x speedup in the fair ONNX benchmark.",
+        "accuracy": "INT8 quantization reduced detection accuracy relative to FP32.",
+        "edge_deployment": "YOLOv8-Nano was substantially faster and smaller than pretrained RT-DETR-L in the CPU speed benchmark.",
+        "limitation": "RT-DETR-L was not fine-tuned on the 7-class helmet dataset; architecture benchmark is speed-only."
+    }
+}

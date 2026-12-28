@@ -1,0 +1,3 @@
+method,small_object_TP,small_object_FN,total_small_ground_truth,small_object_recall,small_object_recall_percentage
+Baseline YOLO,1281,697,1978,0.6476,64.76
+SAHI,870,1108,1978,0.4398,43.98

@@ -1,0 +1,50 @@
+{
+    "model": "D:\\Project-2.2\\results\\day4\\best_int8_calibrated_outputfix.onnx",
+    "inference_method": "SAHI sliced inference with calibrated INT8 ONNX",
+    "test_images": 500,
+    "confidence_threshold": 0.25,
+    "slice_size": 512,
+    "slice_overlap": 0.2,
+    "TP": 5381,
+    "FP": 1162,
+    "FN": 2089,
+    "precision": 0.8224056243313465,
+    "recall": 0.7203480589022758,
+    "f1_score": 0.7680011417969028,
+    "mAP50": 0.5844862273663838,
+    "mAP50_95": 0.30621448401046075,
+    "total_inference_time_sec": 30.132936400000744,
+    "average_inference_time_sec": 0.06026587280000149,
+    "approximate_fps": 16.59313892820574,
+    "model_size_mb": 3.4848861694335938,
+    "per_class_metrics": {
+        "helmet": {
+            "AP50": 0.7203829515118283,
+            "AP50_95": 0.3513546503472803
+        },
+        "head_with_helmet": {
+            "AP50": 0.7950231238660378,
+            "AP50_95": 0.4340065252046603
+        },
+        "person_with_helmet": {
+            "AP50": 0.7143468944776271,
+            "AP50_95": 0.41443903871623633
+        },
+        "face": {
+            "AP50": 0.4992856369487057,
+            "AP50_95": 0.18357937174031577
+        },
+        "head": {
+            "AP50": 0.7251753268263588,
+            "AP50_95": 0.3772038041325868
+        },
+        "person_no_helmet": {
+            "AP50": 0.6371896579341287,
+            "AP50_95": 0.3829179979321458
+        },
+        "person": {
+            "AP50": 0.0,
+            "AP50_95": 0.0
+        }
+    }
+}

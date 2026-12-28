@@ -1,0 +1,74 @@
+[
+    {
+        "Artifact": "YOLOv8 baseline best weights",
+        "Status": "OK",
+        "Path": "D:\\Project-2.2\\results\\day2\\yolov8_baseline\\weights\\best.pt",
+        "Size_MB": 6.174
+    },
+    {
+        "Artifact": "YOLOv8 baseline last weights",
+        "Status": "OK",
+        "Path": "D:\\Project-2.2\\results\\day2\\yolov8_baseline\\weights\\last.pt",
+        "Size_MB": 6.174
+    },
+    {
+        "Artifact": "FP32 ONNX model",
+        "Status": "OK",
+        "Path": "D:\\Project-2.2\\results\\day2\\yolov8_baseline\\weights\\best.onnx",
+        "Size_MB": 12.161
+    },
+    {
+        "Artifact": "Original INT8 ONNX",
+        "Status": "OK",
+        "Path": "D:\\Project-2.2\\results\\day4\\best_int8.onnx",
+        "Size_MB": 3.485
+    },
+    {
+        "Artifact": "Output-fixed INT8 ONNX",
+        "Status": "OK",
+        "Path": "D:\\Project-2.2\\results\\day4\\best_int8_outputfix.onnx",
+        "Size_MB": 3.485
+    },
+    {
+        "Artifact": "Calibrated output-fixed INT8 ONNX",
+        "Status": "OK",
+        "Path": "D:\\Project-2.2\\results\\day4\\best_int8_calibrated_outputfix.onnx",
+        "Size_MB": 3.485
+    },
+    {
+        "Artifact": "SAHI + INT8 evaluation summary",
+        "Status": "OK",
+        "Path": "D:\\Project-2.2\\results\\day4\\sahi_int8_full_evaluation\\sahi_int8_full_evaluation_summary.json",
+        "Size_MB": 0.001
+    },
+    {
+        "Artifact": "Final model comparison CSV",
+        "Status": "OK",
+        "Path": "D:\\Project-2.2\\results\\day4\\final_comparison\\final_model_comparison.csv",
+        "Size_MB": 0.0
+    },
+    {
+        "Artifact": "Final model comparison JSON",
+        "Status": "OK",
+        "Path": "D:\\Project-2.2\\results\\day4\\final_comparison\\final_model_comparison.json",
+        "Size_MB": 0.001
+    },
+    {
+        "Artifact": "RT-DETR-L smoke-test best weights",
+        "Status": "OK",
+        "Path": "D:\\Project-2.2\\results\\day4\\rtdetr_l_smoke_test\\weights\\best.pt",
+        "Size_MB": 63.117
+    },
+    {
+        "Artifact": "RT-DETR-L smoke-test addendum JSON",
+        "Status": "OK",
+        "Path": "D:\\Project-2.2\\results\\day4\\final_comparison\\rtdetr_smoke_test_addendum.json",
+        "Size_MB": 0.001
+    },
+    {
+        "Artifact": "RT-DETR-L smoke-test addendum CSV",
+        "Status": "OK",
+        "Path": "D:\\Project-2.2\\results\\day4\\final_comparison\\rtdetr_smoke_test_addendum.csv",
+        "Size_MB": 0.0
+    }
+]

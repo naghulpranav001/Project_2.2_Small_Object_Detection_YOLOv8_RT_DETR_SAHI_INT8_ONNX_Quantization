@@ -1,0 +1,3 @@
+Model,Dataset_Split,Image_Size,Precision,Recall,mAP50,mAP50_95,Inference_ms_per_image,Parameters_M,Training_Status
+YOLOv8 Nano,Test,320,0.868722,0.576658,0.638823,0.398546,20.1,3.13,Baseline trained model
+RT-DETR-L Improved,Test,320,0.447992,0.126777,0.08365,0.036056,351.5,31.998,3 effective epochs; 490-image subset

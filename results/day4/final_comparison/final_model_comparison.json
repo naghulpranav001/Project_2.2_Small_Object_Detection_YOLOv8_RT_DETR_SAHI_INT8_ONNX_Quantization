@@ -1,0 +1,35 @@
+[
+    {
+        "Model": "YOLOv8 FP32 ONNX",
+        "Inference": "Standard",
+        "Precision (%)": 87.7,
+        "Recall (%)": 66.45,
+        "mAP50 (%)": 72.57,
+        "mAP50-95 (%)": 45.76,
+        "Latency (ms/image)": 55.963,
+        "Model Size (MB)": 12.161,
+        "Evaluation Protocol": "Ultralytics validation"
+    },
+    {
+        "Model": "YOLOv8 Calibrated INT8 ONNX",
+        "Inference": "Standard",
+        "Precision (%)": 77.69,
+        "Recall (%)": 59.39,
+        "mAP50 (%)": 63.87,
+        "mAP50-95 (%)": 34.41,
+        "Latency (ms/image)": 40.757,
+        "Model Size (MB)": 3.485,
+        "Evaluation Protocol": "Ultralytics validation"
+    },
+    {
+        "Model": "YOLOv8 Calibrated INT8 ONNX",
+        "Inference": "SAHI Sliced",
+        "Precision (%)": 82.24056243313464,
+        "Recall (%)": 72.03480589022759,
+        "mAP50 (%)": 58.44862273663838,
+        "mAP50-95 (%)": 30.621448401046074,
+        "Latency (ms/image)": 60.26587280000149,
+        "Model Size (MB)": 3.4848861694335938,
+        "Evaluation Protocol": "Custom IoU matching evaluator"
+    }
+]

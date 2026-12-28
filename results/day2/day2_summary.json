@@ -1,0 +1,51 @@
+{
+    "project": "Project 2.2 - Small Object Detection",
+    "day": 2,
+    "model": "YOLOv8n",
+    "task": "Baseline Object Detection",
+    "training_configuration": {
+        "epochs": 10,
+        "image_size": 416,
+        "batch_size": 8,
+        "device": "CPU",
+        "dataset_classes": 7,
+        "train_images": 3500,
+        "validation_images": 1000,
+        "test_images": 500
+    },
+    "validation_metrics": {
+        "precision": 0.864,
+        "recall": 0.724,
+        "mAP50": 0.796,
+        "mAP50_95": 0.503
+    },
+    "test_metrics": {
+        "precision": 0.8817,
+        "recall": 0.6349,
+        "mAP50": 0.696,
+        "mAP50_95": 0.4395
+    },
+    "class_distribution": {
+        "helmet": 19252,
+        "head_with_helmet": 16048,
+        "person_with_helmet": 14767,
+        "face": 14135,
+        "head": 6120,
+        "person_no_helmet": 5248,
+        "person": 8
+    },
+    "observations": [
+        "Baseline training completed successfully.",
+        "Test recall is lower than validation recall.",
+        "Face detection has relatively weak recall.",
+        "Person class is extremely underrepresented.",
+        "Small-object detection requires further improvement."
+    ],
+    "artifacts": {
+        "best_model": "D:\\Project-2.2\\results\\day2\\yolov8_baseline\\weights\\best.pt",
+        "last_model": "D:\\Project-2.2\\results\\day2\\yolov8_baseline\\weights\\last.pt",
+        "test_evaluation": "D:\\Project-2.2\\results\\day2\\test_evaluation",
+        "batch_inference": "D:\\Project-2.2\\results\\day2\\batch_inference"
+    },
+    "status": "Completed"
+}

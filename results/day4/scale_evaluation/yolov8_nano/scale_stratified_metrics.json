@@ -1,0 +1,41 @@
+{
+    "model": "D:\\Project-2.2\\results\\day2\\yolov8_baseline\\weights\\best.pt",
+    "dataset": "D:\\Project-2.2\\data\\processed\\yolo\\data.yaml",
+    "split": "test",
+    "image_size": 640,
+    "test_images": 500,
+    "ground_truth_annotations": 7470,
+    "total_predictions": 71738,
+    "area_metrics": [
+        {
+            "area_bucket": "Small",
+            "area_range_px2": [
+                0,
+                1023.999999
+            ],
+            "AP50_95": 0.3507539114521576,
+            "AP50": 0.6469397469688403,
+            "AR100": 0.4924343162488087
+        },
+        {
+            "area_bucket": "Medium",
+            "area_range_px2": [
+                1024,
+                9216
+            ],
+            "AP50_95": 0.605912996815195,
+            "AP50": 0.8894797150109104,
+            "AR100": 0.7110559073803496
+        },
+        {
+            "area_bucket": "Large",
+            "area_range_px2": [
+                9216.000001,
+                10000000000.0
+            ],
+            "AP50_95": 0.5264478803503658,
+            "AP50": 0.7364534553281751,
+            "AR100": 0.6141891666064369
+        }
+    ]
+}

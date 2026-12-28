@@ -1,0 +1,6 @@
+image_name,baseline_detections,sahi_detections,baseline_inference_time_sec,sahi_inference_time_sec,additional_detections
+hard_hat_workers1004.png,21,22,4.792,0.226,1
+hard_hat_workers101.png,18,16,0.102,0.065,-2
+hard_hat_workers1012.png,13,15,0.107,0.07,2
+hard_hat_workers1036.png,12,10,0.091,0.055,-2
+hard_hat_workers1056.png,7,7,0.098,0.059,0

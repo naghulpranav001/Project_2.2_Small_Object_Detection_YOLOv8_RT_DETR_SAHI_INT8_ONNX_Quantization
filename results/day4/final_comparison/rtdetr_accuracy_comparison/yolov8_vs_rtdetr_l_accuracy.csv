@@ -1,0 +1,3 @@
+Model,Training Status,Precision,Recall,mAP50,mAP50-95,Evaluation Time (minutes)
+YOLOv8 Nano,Baseline trained,0.8687216861658695,0.576657557368551,0.6388232517697003,0.3985455757962166,0.29
+RT-DETR-L,"Smoke test: 1 epoch, 105 images",0.0,0.0,0.0,0.0,2.58

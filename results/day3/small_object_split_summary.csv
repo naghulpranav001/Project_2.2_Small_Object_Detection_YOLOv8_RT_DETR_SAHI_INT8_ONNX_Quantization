@@ -1,0 +1,4 @@
+split,total_objects,small_objects,small_object_percentage
+test,7470,1978,26.479250334672024
+train,53239,15110,28.38144968913766
+val,14869,4077,27.419463312932947

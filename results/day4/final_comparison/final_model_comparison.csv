@@ -1,0 +1,4 @@
+Model,Inference,Precision (%),Recall (%),mAP50 (%),mAP50-95 (%),Latency (ms/image),Model Size (MB),Evaluation Protocol
+YOLOv8 FP32 ONNX,Standard,87.7,66.45,72.57,45.76,55.963,12.161,Ultralytics validation
+YOLOv8 Calibrated INT8 ONNX,Standard,77.69,59.39,63.87,34.41,40.757,3.485,Ultralytics validation
+YOLOv8 Calibrated INT8 ONNX,SAHI Sliced,82.24056243313464,72.03480589022759,58.44862273663838,30.621448401046074,60.26587280000149,3.4848861694335938,Custom IoU matching evaluator

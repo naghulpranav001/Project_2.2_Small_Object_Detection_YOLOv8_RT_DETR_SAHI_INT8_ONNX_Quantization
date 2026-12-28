@@ -1,0 +1,13 @@
+Artifact,Status,Path,Size_MB
+YOLOv8 baseline best weights,OK,D:\Project-2.2\results\day2\yolov8_baseline\weights\best.pt,6.174
+YOLOv8 baseline last weights,OK,D:\Project-2.2\results\day2\yolov8_baseline\weights\last.pt,6.174
+FP32 ONNX model,OK,D:\Project-2.2\results\day2\yolov8_baseline\weights\best.onnx,12.161
+Original INT8 ONNX,OK,D:\Project-2.2\results\day4\best_int8.onnx,3.485
+Output-fixed INT8 ONNX,OK,D:\Project-2.2\results\day4\best_int8_outputfix.onnx,3.485
+Calibrated output-fixed INT8 ONNX,OK,D:\Project-2.2\results\day4\best_int8_calibrated_outputfix.onnx,3.485
+SAHI + INT8 evaluation summary,OK,D:\Project-2.2\results\day4\sahi_int8_full_evaluation\sahi_int8_full_evaluation_summary.json,0.001
+Final model comparison CSV,OK,D:\Project-2.2\results\day4\final_comparison\final_model_comparison.csv,0.0
+Final model comparison JSON,OK,D:\Project-2.2\results\day4\final_comparison\final_model_comparison.json,0.001
+RT-DETR-L smoke-test best weights,OK,D:\Project-2.2\results\day4\rtdetr_l_smoke_test\weights\best.pt,63.117
+RT-DETR-L smoke-test addendum JSON,OK,D:\Project-2.2\results\day4\final_comparison\rtdetr_smoke_test_addendum.json,0.001
+RT-DETR-L smoke-test addendum CSV,OK,D:\Project-2.2\results\day4\final_comparison\rtdetr_smoke_test_addendum.csv,0.0

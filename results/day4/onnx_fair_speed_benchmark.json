@@ -1,0 +1,35 @@
+[
+    {
+        "Model":"FP32 ONNX",
+        "Average Latency (ms)":55.963153,
+        "Median Latency (ms)":55.8049,
+        "Min Latency (ms)":52.0953999999,
+        "Max Latency (ms)":65.4153,
+        "FPS":17.8689002744,
+        "Model Size (MB)":12.1614379883,
+        "Speedup vs FP32":1.0,
+        "Size Reduction (%)":0.0
+    },
+    {
+        "Model":"Original INT8",
+        "Average Latency (ms)":40.798775,
+        "Median Latency (ms)":41.0004999999,
+        "Min Latency (ms)":36.8277,
+        "Max Latency (ms)":43.8355000001,
+        "FPS":24.5105398385,
+        "Model Size (MB)":3.4848871231,
+        "Speedup vs FP32":1.3716870911,
+        "Size Reduction (%)":71.3447774312
+    },
+    {
+        "Model":"Calibrated INT8",
+        "Average Latency (ms)":40.756994,
+        "Median Latency (ms)":40.9133999999,
+        "Min Latency (ms)":35.4178,
+        "Max Latency (ms)":43.3257,
+        "FPS":24.5356661976,
+        "Model Size (MB)":3.4848861694,
+        "Speedup vs FP32":1.3730932414,
+        "Size Reduction (%)":71.344785273
+    }
+]

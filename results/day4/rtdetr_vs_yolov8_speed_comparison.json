@@ -1,0 +1,16 @@
+[
+    {
+        "Model":"YOLOv8-Nano",
+        "Average Latency (ms)":86.8236699999,
+        "Median Latency (ms)":86.3757,
+        "FPS":11.5175965264,
+        "Model Size (MB)":6.1738681793
+    },
+    {
+        "Model":"RT-DETR-L",
+        "Average Latency (ms)":770.5253399999,
+        "Median Latency (ms)":764.3042,
+        "FPS":1.2978158512,
+        "Model Size (MB)":63.4302444458
+    }
+]

@@ -1,0 +1,5 @@
+configuration,slice_size,overlap,TP,FP,FN,precision,recall,F1_score,small_object_TP,small_object_FN,small_object_recall,total_inference_time_sec,average_time_per_image_sec
+SAHI_512_20,512,0.2,1256,189,458,0.8692,0.7328,0.7952,193,270,0.4168,5.66,0.057
+SAHI_640_20,640,0.2,1256,189,458,0.8692,0.7328,0.7952,193,270,0.4168,5.69,0.057
+SAHI_640_30,640,0.3,1256,189,458,0.8692,0.7328,0.7952,193,270,0.4168,5.76,0.058
+SAHI_800_20,800,0.2,1256,189,458,0.8692,0.7328,0.7952,193,270,0.4168,5.98,0.06

@@ -1,0 +1,16 @@
+{
+    "experiment": "Improved INT8 Calibration",
+    "fp32_model_path": "D:\\Project-2.2\\results\\day2\\yolov8_baseline\\weights\\best.onnx",
+    "improved_int8_model_path": "D:\\Project-2.2\\results\\day4\\best_int8_calibrated.onnx",
+    "calibration_images": 300,
+    "preprocessing": "YOLO LetterBox 640x640, RGB, normalized 0-1",
+    "quantization_format": "QDQ",
+    "activation_type": "QUInt8",
+    "weight_type": "QInt8",
+    "calibration_method": "MinMax",
+    "per_channel": true,
+    "fp32_model_size_mb": 12.16143798828125,
+    "improved_int8_model_size_mb": 3.485154151916504,
+    "size_reduction_percent": 71.34258173026254,
+    "onnx_validation": "PASSED"
+}

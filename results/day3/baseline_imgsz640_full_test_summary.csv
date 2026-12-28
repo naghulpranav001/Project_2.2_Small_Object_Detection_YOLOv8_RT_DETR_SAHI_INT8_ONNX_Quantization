@@ -1,0 +1,2 @@
+model,TP,FP,FN,precision,recall,F1_score,small_object_TP,small_object_FN,small_object_recall,total_inference_time_sec,average_time_per_image_sec
+YOLOv8 Baseline imgsz=640,6139,1244,1331,0.8315048083434918,0.8218206157965194,0.8266343499629705,1281,697,0.6476238624873609,42.88048839569092,0.08576097679138184

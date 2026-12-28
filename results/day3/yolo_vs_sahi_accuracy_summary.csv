@@ -1,0 +1,3 @@
+method,TP,FP,FN,precision,recall,F1_score,total_inference_time_sec,average_time_per_image_sec
+Baseline YOLO,701,129,152,0.8446,0.8218,0.833,4.554,0.091
+SAHI,649,102,204,0.8642,0.7608,0.8092,2.816,0.056

@@ -1,0 +1,4 @@
+Model,Precision,Recall,mAP50,mAP50-95,Latency_ms,Size_MB
+FP32 ONNX,0.877,0.6645,0.7257,0.4576,55.963,12.161
+Original INT8 Output-Fixed,0.8031,0.5757,0.6417,0.3442,40.799,3.485
+Calibrated INT8 Output-Fixed,0.7769,0.5939,0.6387,0.3441,40.757,3.485

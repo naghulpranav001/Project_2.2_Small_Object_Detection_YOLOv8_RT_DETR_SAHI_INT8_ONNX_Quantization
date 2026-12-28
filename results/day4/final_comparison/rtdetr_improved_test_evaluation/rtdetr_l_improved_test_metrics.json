@@ -1,0 +1,12 @@
+{
+    "model": "RT-DETR-L",
+    "training_status": "490 images, 3 total training epochs",
+    "checkpoint": "D:\\Project-2.2\\results\\day4\\rtdetr_continued_training\\rtdetr_l_490_images_2_more_epochs\\weights\\best.pt",
+    "test_images": 500,
+    "imgsz": 320,
+    "precision": 0.4479915764705565,
+    "recall": 0.12677708079609265,
+    "map50": 0.08365012055175393,
+    "map50_95": 0.03605561406727459,
+    "evaluation_time_minutes": 3.11
+}

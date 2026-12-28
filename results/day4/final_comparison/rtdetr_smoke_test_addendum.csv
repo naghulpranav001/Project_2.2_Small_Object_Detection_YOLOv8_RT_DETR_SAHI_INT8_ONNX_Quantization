@@ -1,0 +1,2 @@
+Model,Experiment,Epochs,Training Images,Validation Images,Training Time (minutes),Precision,Recall,mAP50,mAP50-95,Diagnostic Images,Images With Detections,Total Diagnostic Detections,Mean Max Confidence,Benchmark Status
+RT-DETR-L,CPU Smoke Test,1,105,1000,15.34,0.0,0.0,0.0,0.0,10,10,3000,0.1520198628306389,INCOMPLETE

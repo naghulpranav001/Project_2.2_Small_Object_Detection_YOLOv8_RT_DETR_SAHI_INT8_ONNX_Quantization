@@ -1,0 +1,20 @@
+[
+    {
+        "Model": "YOLOv8 Nano",
+        "Training Status": "Baseline trained",
+        "Precision": 0.8687216861658695,
+        "Recall": 0.576657557368551,
+        "mAP50": 0.6388232517697003,
+        "mAP50-95": 0.3985455757962166,
+        "Evaluation Time (minutes)": 0.29
+    },
+    {
+        "Model": "RT-DETR-L",
+        "Training Status": "Smoke test: 1 epoch, 105 images",
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "mAP50": 0.0,
+        "mAP50-95": 0.0,
+        "Evaluation Time (minutes)": 2.58
+    }
+]

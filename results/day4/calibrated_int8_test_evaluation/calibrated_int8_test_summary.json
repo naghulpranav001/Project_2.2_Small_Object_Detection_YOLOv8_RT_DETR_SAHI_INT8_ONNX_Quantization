@@ -1,0 +1,14 @@
+{
+    "model": "YOLOv8 Calibrated INT8 ONNX Output-Fixed",
+    "model_path": "D:\\Project-2.2\\results\\day4\\best_int8_calibrated_outputfix.onnx",
+    "dataset_yaml": "D:\\Project-2.2\\data\\processed\\yolo\\data.yaml",
+    "split": "test",
+    "image_size": 640,
+    "batch_size": 1,
+    "device": "CPU",
+    "precision": 0.7769152366399746,
+    "recall": 0.5938986137224932,
+    "mAP50": 0.6387240439021278,
+    "mAP50_95": 0.3440634956086124,
+    "evaluation_time_seconds": 32.425973892211914
+}
